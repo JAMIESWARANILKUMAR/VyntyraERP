@@ -1,0 +1,4 @@
+
+> @vyntyra/shared@0.1.0 build C:\Users\Jamia\ERP Software\packages\shared
+> tsc -p tsconfig.json
+
